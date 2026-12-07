@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мир Путешествий - Туры</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="page">
+        <nav class="menu">
+            <a class="menu__link" href="index.html">Главная</a>
+            <a class="menu__link" href="tours.html">Наши туры</a>
+            <a class="menu__link" href="gallery.html">Галерея</a>
+            <a class="menu__link" href="contacts.html">Контакты</a>
+        </nav>
+
+        <h1 class="page__title">Таблица доступных туров (Данные с сервера)</h1>
+
+        <div id="table-status"></div>
+
+        <table class="table">
+            <thead>
+                <tr>
+                    <th class="table__cell table__cell--left">Страна</th>
+                    <th class="table__cell table__cell--center">Длительность</th>
+                    <th class="table__cell table__cell--right">Цена</th>
+                </tr>
+            </thead>
+            <tbody id="tours-table-body"></tbody>
+        </table>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

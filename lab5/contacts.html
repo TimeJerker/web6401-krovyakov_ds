@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мир Путешествий - Контакты</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="page">
+        <nav class="menu">
+            <a class="menu__link" href="index.html">Главная</a>
+            <a class="menu__link" href="tours.html">Наши туры</a>
+            <a class="menu__link" href="gallery.html">Галерея</a>
+            <a class="menu__link" href="contacts.html">Контакты</a>
+        </nav>
+
+        <h1 class="page__title">Оставить заявку на подбор тура</h1>
+
+        <form class="form" id="tour-form" novalidate>
+            <div class="form__group">
+                <label class="form__label" for="client-name">Ваше имя:</label>
+                <input class="form__input" type="text" id="client-name" placeholder="Иван">
+                <span class="form__error" id="name-error"></span>
+            </div>
+
+            <div class="form__group">
+                <label class="form__label" for="client-phone">Номер телефона:</label>
+                <input class="form__input" type="tel" id="client-phone" placeholder="+79991234567">
+                <span class="form__error" id="phone-error"></span>
+            </div>
+
+            <div class="form__group">
+                <label class="form__label" for="travel-date">Дата вылета:</label>
+                <input class="form__input" type="date" id="travel-date">
+                <span class="form__error" id="date-error"></span>
+            </div>
+
+            <div class="form__group form__group--checkbox">
+                <input type="checkbox" id="agreement">
+                <label for="agreement">Согласен на обработку персональных данных</label>
+            </div>
+            <span class="form__error" id="agreement-error"></span>
+
+            <button class="form__button" type="submit">Отправить заявку</button>
+            <div id="form-status"></div>
+        </form>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
